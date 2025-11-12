@@ -81,3 +81,10 @@ firebase deploy --only functions
 
 ---
 
+
+### Paso 7: En la Consola de Firebase en Functions
+
+**Requisito previo:** Asegúrate de que tu proyecto de Firebase esté en el **plan Blaze (pago por uso)**.
+
+<img width="1663" height="887" alt="Captura de pantalla 2025-11-12 a la(s) 2 16 21 p m" src="https://github.com/user-attachments/assets/c4e64730-0257-491c-ba29-42f63634d8a4" />
+
